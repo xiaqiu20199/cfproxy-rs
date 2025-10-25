@@ -1,4 +1,4 @@
-name = "cfproxy-rs"
+name = "cf-proxy-1025"
 main = "_worker.js"
 compatibility_date = "2025-06-09"
 # workers_dev = true
